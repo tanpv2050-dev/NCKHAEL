@@ -1,0 +1,5 @@
+# Báo cáo kiểm thử (06/12/2026, bản ael-2.4)
+- Máy chủ: 78 test tự động trên mô phỏng Apps Script, gồm các test mới: guard, gắn cờ nhờ làm hộ, Giáo viên AI (không gửi nội dung bài làm cho Gemini; loại dữ liệu DEMO), nhắc học sinh, nhật ký (kiểm tra đầu vào, chuỗi băm, phát hiện sửa lén, đính chính, xác nhận hằng tháng, GV không ghi hộ). Tất cả đạt.
+- Trình duyệt (Chromium/Playwright): e2e2 (23 kiểm tra: tải Word/PDF, học bài, mọi dạng bài, luyện nói giả lập) chạy lặp 8 lần đều đạt; e3 (18 kiểm tra: chặn dán/Ctrl+V/kéo thả/sao chép, thẻ nhắc, tab Giáo viên AI, nhật ký) đạt.
+- Lỗi thật được tìm thấy và sửa trong lúc kiểm thử: nếu câu đầu của lượt luyện là điền khuyết, sắp xếp hoặc ghép cặp thì trang báo lỗi JavaScript và không hiện bài (xảy ra ngẫu nhiên theo thứ tự câu).
+- CHƯA kiểm thử: site thật trên Cloudflare và Apps Script/Gemini thật; bàn phím điện thoại thật (gợi ý dán của bàn phím có thể khác nhau); tải đồng thời nhiều học sinh; ngưỡng cảnh báo chưa hiệu chỉnh bằng dữ liệu thật.
